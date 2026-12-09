@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#071a35"><title>NICO HAVO YO‘LLARI — International Travel</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topbar">✦ NICO CLUB — SAYOHAT QILING, BONUS TO‘PLANG <span>ALOQA: +998 93 902 04 44</span></div>
+<header class="header">
+ <a class="brand" href="#home" data-page="home"><span class="logo">✈</span><span>NICO <b>AIRWAYS</b><small>NICO HAVO YO‘LLARI</small></span></a>
+ <button class="hamb" id="hamb">☰</button>
+ <nav id="nav">
+  <a href="#home" data-page="home" class="active">Bosh sahifa</a>
+  <a href="#flights" data-page="flights">Reyslar</a>
+  <a href="#destinations" data-page="destinations">Yo‘nalishlar</a>
+  <a href="#food" data-page="food">Taomnoma</a>
+  <a href="#comfort" data-page="comfort">Qulayliklar</a>
+  <a href="#crew" data-page="crew">Jamoa</a>
+  <a href="#bonus" data-page="bonus">Bonuslar</a>
+  <a href="#booking" data-page="booking" class="nav-button">Chipta qidirish ↗</a>
+ </nav>
+</header>
+
+<main>
+<section class="page active" id="page-home" data-title="Bosh sahifa">
+ <section class="hero">
+  <video autoplay muted loop playsinline class="hero-video" poster="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=1800&q=85"><source src="https://videos.pexels.com/video-files/3141208/3141208-hd_1920_1080_25fps.mp4" type="video/mp4"></video>
+  <div class="hero-shade"></div><div class="hero-copy">
+   <div class="eyebrow">✦ DUNYO SIZNI KUTMOQDA</div><h1>Har parvozda<br><em>yangi imkoniyat.</em></h1>
+   <p>O‘zbekistonning barcha hududlaridan dunyo mamlakatlari sari sayohatni rejalashtiring. Qulaylik, e’tibor va unutilmas taassurotlar.</p>
+   <button class="btn primary" data-go="booking">Parvozni rejalashtirish <b>→</b></button>
+  </div>
+  <div class="hero-bottom"><div><b>100</b><span>davlat katalogi</span></div><div><b>14</b><span>O‘zbekiston jo‘nash hududi</span></div><div><b>2</b><span>xizmat klassi</span></div></div>
+ </section>
+ <section class="booking-panel wrap" id="bookingBox">
+  <div class="eyebrow blue">SAYOHATINGIZNI REJALASHTIRING</div><h2>Aviachiptani qidiring</h2>
+  <form id="searchForm" class="search-grid">
+   <label>Qayerdan — O‘zbekiston hududi<select id="origin"></select></label>
+   <label>Qaysi davlatga?<select id="country"></select></label>
+   <label>Shahar<select id="city"></select></label>
+   <label>Uchish sanasi<input id="date" type="date" required></label>
+   <label>Yo‘lovchilar<select id="pax"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+   <label>Klass<select id="klass"><option value="Economy">Oddiy klass</option><option value="Business">Biznes klass</option></select></label>
+   <button class="btn dark" type="submit">Reyslarni qidirish →</button>
+  </form><p class="disclaimer">Demo loyiha: davlatlar katalogi 100 ta mamlakatni qamrab oladi. Bu ro‘yxat real, tasdiqlangan to‘g‘ridan-to‘g‘ri reyslar mavjudligini anglatmaydi.</p>
+ </section>
+ <section class="wrap section">
+  <div class="section-head"><div><div class="eyebrow blue">ILHOM OLING</div><h2>Sayohat uchun <em>manzillar</em></h2><p>Carousel orqali mashhur yo‘nalishlarni ko‘rib chiqing.</p></div><div class="carousel-controls"><button data-carousel="destCarousel" data-dir="-1">←</button><button data-carousel="destCarousel" data-dir="1">→</button></div></div>
+  <div class="carousel" id="destCarousel">
+   <article class="dest-card"><img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?auto=format&fit=crop&w=700&q=80"><div><small>TURKIYA</small><h3>Istanbul</h3><button data-go="destinations">Yo‘nalishni ko‘rish ↗</button></div></article>
+   <article class="dest-card"><img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=700&q=80"><div><small>BIRLASHGAN ARAB AMIRLIKLARI</small><h3>Dubai</h3><button data-go="destinations">Yo‘nalishni ko‘rish ↗</button></div></article>
+   <article class="dest-card"><img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=700&q=80"><div><small>YAPONIYA</small><h3>Tokyo</h3><button data-go="destinations">Yo‘nalishni ko‘rish ↗</button></div></article>
+   <article class="dest-card"><img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=700&q=80"><div><small>FRANSIYA</small><h3>Paris</h3><button data-go="destinations">Yo‘nalishni ko‘rish ↗</button></div></article>
+   <article class="dest-card"><img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=700&q=80"><div><small>GRETSIYA</small><h3>Santorini</h3><button data-go="destinations">Yo‘nalishni ko‘rish ↗</button></div></article>
+  </div>
+ </section>
+ <section class="feature-band"><div><div class="eyebrow">NICO EXPERIENCE</div><h2>Safaringizning har lahzasi<br><em>qadrli.</em></h2><p>Ikki xil klass, turli taomlar va sayohat davomida qulay xizmatlar.</p></div><button class="btn primary" data-go="comfort">Qulayliklarni ko‘rish →</button></section>
+</section>
+
+<section class="page" id="page-flights">
+ <div class="page-hero"><div class="eyebrow">PARVOZLAR JADVALI</div><h1>Reyslar va <em>bronlash</em></h1><p>Qidiruv mezonlaringiz bo‘yicha namunaviy reyslar.</p></div>
+ <section class="wrap section">
+  <div class="booking-panel compact"><h2>Qidiruvni o‘zgartirish</h2><form id="flightSearchForm" class="search-grid"><label>Jo‘nash hududi<select id="origin2"></select></label><label>Davlat<select id="country2"></select></label><label>Shahar<select id="city2"></select></label><label>Sana<input id="date2" type="date"></label><label>Klass<select id="klass2"><option>Economy</option><option>Business</option></select></label><button class="btn dark">Qidirish ↗</button></form></div>
+  <div class="results-head"><div><div class="eyebrow blue">TOPILGAN REYSLAR</div><h2 id="resultTitle">Namunaviy reyslar</h2></div><span class="tag">DEMO JADVAL</span></div>
+  <div id="flightResults" class="flight-results"></div>
+  <p class="disclaimer">Reys raqamlari, vaqtlar, narxlar va bo‘sh joylar namuna uchun yaratilgan. Haqiqiy jadval aviakompaniya ma’lumotlari bilan tasdiqlanishi kerak.</p>
+ </section>
+</section>
+
+<section class="page" id="page-destinations">
+ <div class="page-hero"><div class="eyebrow">100 TA DAVLAT KATALOGI</div><h1>Manzilingizni <em>tanlang.</em></h1><p>O‘zbekistonning barcha hududlaridan dunyo bo‘ylab yo‘nalishlarni ko‘rib chiqing.</p></div>
+ <section class="wrap section">
+  <div class="origin-box"><div><div class="eyebrow blue">JO‘NASH HUDUDI</div><h2>O‘zbekiston bo‘ylab</h2><p>Qoraqalpog‘iston Respublikasi, 12 viloyat va Toshkent shahri.</p></div><select id="origin3"></select></div>
+  <div class="destination-tools"><input id="countrySearch" placeholder="Davlat yoki shaharni qidiring..."><select id="continentFilter"><option value="all">Barcha mintaqalar</option><option>Osiyo</option><option>Yevropa</option><option>Afrika</option><option>Shimoliy Amerika</option><option>Janubiy Amerika</option><option>Okeaniya</option></select></div>
+  <div class="country-grid" id="countryGrid"></div>
+ </section>
+</section>
+
+<section class="page" id="page-food">
+ <div class="page-hero"><div class="eyebrow">NICO SKY DINING</div><h1>Osmondagi <em>ta’mlar.</em></h1><p>Parvoz davomida taklif etilishi mumkin bo‘lgan taomlar va ularning tarkibi.</p></div>
+ <section class="wrap section">
+  <div class="food-intro"><div><div class="eyebrow blue">TAOMNOMA</div><h2>Har bir klass uchun<br><em>o‘ziga xos menyu.</em></h2><p>Quyidagi menyu tasviriy namuna. Haqiqiy taomlar yo‘nalish, parvoz davomiyligi va xizmat turiga qarab o‘zgaradi.</p></div><img src="https://images.unsplash.com/photo-1540331547168-8b63109225b7?auto=format&fit=crop&w=1000&q=85" alt="Samolyotdagi taomlar"></div>
+  <div class="food-tabs"><button class="active" data-food="all">Barchasi</button><button data-food="Economy">Oddiy klass</button><button data-food="Business">Biznes klass</button></div>
+  <div class="food-grid" id="foodGrid"></div>
+  <div class="diet-note"><b>Maxsus ovqatlanish:</b> vegetarian, vegan, bolalar menyusi yoki ayrim allergenlardan xoli taomlar faqat oldindan so‘rov va xizmat mavjudligi tasdiqlanganda taqdim etilishi mumkin. Tarkibni buyurtmadan oldin tekshiring.</div>
+ </section>
+</section>
+
+<section class="page" id="page-comfort">
+ <div class="page-hero"><div class="eyebrow">NICO COMFORT</div><h1>Qulaylik — bizning <em>ustuvorligimiz.</em></h1><p>Safaringizni rejalashtirishdan manzilga yetguningizcha o‘ylangan xizmatlar.</p></div>
+ <section class="wrap section"><div class="comfort-grid">
+  <article><span>✈</span><h3>Qulay bronlash</h3><p>Yo‘nalish, sana va klass bo‘yicha sodda qidiruv.</p></article>
+  <article><span>♧</span><h3>Parvoz taomnomasi</h3><p>Issiq ovqat, yengil tamaddi va ichimliklar menyusi.</p></article>
+  <article><span>◈</span><h3>Bagaj ma’lumoti</h3><p>Bagaj me’yorlari tarifga qarab belgilanadi va oldindan ko‘rsatiladi.</p></article>
+  <article><span>◎</span><h3>Bolali yo‘lovchilar</h3><p>Oilaviy safar uchun zarur ma’lumot va yordam.</p></article>
+  <article><span>⌁</span><h3>Maxsus yordam</h3><p>Harakatlanishda yordam kerak bo‘lgan yo‘lovchilar uchun oldindan murojaat.</p></article>
+  <article><span>✦</span><h3>NICO CLUB</h3><p>Demo bonus tizimi va sodiqlik g‘oyalari.</p></article>
+ </div>
+ <div class="class-comparison"><article><div class="eyebrow blue">ECONOMY</div><h2>Oddiy klass</h2><p>Tejamkor va kundalik safarlar uchun.</p><ul><li>Standart o‘rindiq</li><li>Tarifga mos qo‘l yuki</li><li>Tanlangan menyu varianti</li><li>Asosiy bron yordami</li></ul><b>Demo: 1 250 000 so‘mdan</b></article><article class="premium"><div class="eyebrow">BUSINESS</div><h2>Biznes klass</h2><p>Qo‘shimcha makon va premium xizmatlar.</p><ul><li>Kengroq o‘rindiq</li><li>Ustuvor ro‘yxatdan o‘tish</li><li>Kengaytirilgan taomnoma</li><li>Tarifga mos qo‘shimcha bagaj</li></ul><b>Demo: 3 900 000 so‘mdan</b></article></div>
+ </section>
+</section>
+
+<section class="page" id="page-crew">
+ <div class="page-hero"><div class="eyebrow">BIZNING JAMOA</div><h1>Parvoz ortidagi <em>insonlar.</em></h1><p>Quyidagi profillar va ekipaj taqsimoti faqat demo loyiha uchun to‘qilgan namunalar.</p></div>
+ <section class="wrap section"><div class="crew-stats"><div><b>12</b><span>namunaviy uchuvchi</span></div><div><b>18</b><span>namunaviy bort kuzatuvchi</span></div><div><b>30</b><span>demo jamoa</span></div></div>
+ <div class="crew-grid">
+  <article><div class="avatar">AK</div><small>KAPITAN · NHA 201</small><h3>Aziz Karimov</h3><p>Toshkent — Istanbul demo reysi ekipaj rahbari.</p></article>
+  <article><div class="avatar pink">MS</div><small>IKKINCHI UCHUVCHI · NHA 201</small><h3>Madina Saidova</h3><p>Namunaviy parvoz ekipaji a’zosi.</p></article>
+  <article><div class="avatar pink">DL</div><small>BORT KUZATUVCHI</small><h3>Dilnoza Latipova</h3><p>Yo‘lovchilar qulayligi va bort xizmati.</p></article>
+  <article><div class="avatar">JT</div><small>BORT KUZATUVCHI</small><h3>Jasur Tursunov</h3><p>Namunaviy bort xizmati jamoasi a’zosi.</p></article>
+ </div><div class="crew-table"><h2>Reyslar va demo ekipaj</h2><div class="table-scroll"><table><tr><th>Reys</th><th>Yo‘nalish</th><th>Kapitаn</th><th>Ikkinchi uchuvchi</th><th>Bort jamoasi</th></tr><tr><td>NHA 201</td><td>Toshkent–Istanbul</td><td>Aziz Karimov</td><td>Madina Saidova</td><td>Dilnoza Latipova, Jasur Tursunov</td></tr><tr><td>NHA 305</td><td>Toshkent–Dubai</td><td>Bekzod Aliyev</td><td>Kamola Rahimova</td><td>Demo jamoa A</td></tr><tr><td>NHA 410</td><td>Toshkent–Seoul</td><td>Rustam Sobirov</td><td>Nilufar Xasanova</td><td>Demo jamoa B</td></tr></table></div></div>
+ <p class="disclaimer">Xodimlar soni va ismlar haqiqiy kompaniya shtati yoki real ekipaj ro‘yxati emas.</p></section>
+</section>
+
+<section class="page" id="page-bonus">
+ <div class="page-hero"><div class="eyebrow">NICO CLUB</div><h1>Har safarda <em>bonus.</em></h1><p>Yo‘lovchilarni jalb qilish uchun sodiqlik dasturi konsepsiyasi.</p></div>
+ <section class="wrap section"><div class="bonus-hero"><div class="bonus-star">✦</div><h2>Ko‘proq uching.<br>Ko‘proq imkoniyat oling.</h2><p>Quyidagi bonuslar loyiha namunasidir. Haqiqiy dastur ishga tushmagan.</p></div><div class="bonus-cards"><article><b>500</b><h3>Welcome bonus</h3><p>Ro‘yxatdan o‘tish uchun demo ball.</p></article><article><b>2×</b><h3>Bayram aksiyasi</h3><p>Maxsus kunlarda ikki karra demo ball.</p></article><article><b>VIP</b><h3>NICO Elite</h3><p>Ko‘p safar qiluvchilar uchun premium maqom konsepsiyasi.</p></article></div></section>
+</section>
+</main>
+
+<footer><a class="brand" href="#home" data-page="home"><span class="logo">✈</span><span>NICO <b>AIRWAYS</b><small>NICO HAVO YO‘LLARI</small></span></a><p>© 2026 NICO HAVO YO‘LLARI · O‘quv/demo loyiha. Haqiqiy aviatashuvchi emas.</p><a href="tel:+998939020444">+998 93 902 04 44</a></footer>
+
+<div class="modal" id="modal"><div class="modal-card"><button class="close" id="close">×</button><div class="eyebrow blue">BRON SO‘ROVI</div><h2>Ma’lumotlaringiz</h2><p id="modalFlight"></p><form id="bookingForm"><label>Ism familiya<input name="name" required placeholder="Ismingiz"></label><label>Telefon<input name="phone" required placeholder="+998 90 000 00 00"></label><label>Email (ixtiyoriy)<input name="email" type="email" placeholder="name@example.com"></label><label>Izoh<textarea name="note" rows="2"></textarea></label><label class="check"><input type="checkbox" required> Demo bron so‘rovi yuborilishiga roziman.</label><button class="btn primary full">Telegram botga yuborish ↗</button></form><p class="disclaimer" id="modalMsg">Hozircha demo so‘rov. Bu chipta tasdig‘i emas.</p></div></div>
+<div class="toast" id="toast"></div>
+<script src="script.js"></script>
+</body></html>
